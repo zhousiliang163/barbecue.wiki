@@ -45,8 +45,9 @@
 * [列表](variable_testPlan_list)  
 
 ## 测试用例步骤管理  
-### http步骤管理
-* [](variable_testPlan_add) 
-* [删除](variable_testPlan_delete) 
-* [修改](variable_testPlan_edit)
-* [列表](variable_testPlan_list)  
+* [根据测试用例Id获取步骤](testCaseStep_getStepListByTestCaseId)  
+* [根据步骤Id获取子步骤](testCaseStep_getChildStepListByStepId) 
+* [删除步骤](testCaseStep_deleteByStepId) 
+### http步骤
+* [保存](testCaseStep_http_save) 
+* [发送](testCaseStep_http__send) 
