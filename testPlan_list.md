@@ -11,8 +11,7 @@ get
 ## 请求参数  
 ```json 
 {
-  "projectId":"项目id",
-  "accountNum":"用户账号"
+  "projectId":"项目id"
 }
 ```
 
@@ -21,7 +20,15 @@ get
 {
   "success":true,  //false-失败，true-成功
   "msg":"操作成功",//操作结果信息
-  "data":null     //返回业务数据
-       
+  "data":{    //返回业务数据
+        "id":"唯一id",
+        "creator":"",
+        "createDate":"2022/12/22 11:00:00",
+        "modifier":"",
+        "modifyDate":"2022/12/22 11:00:00",
+        "status":1,
+        "name":"名称",
+        "remark":"描述"
+  }     
 }
 ```
