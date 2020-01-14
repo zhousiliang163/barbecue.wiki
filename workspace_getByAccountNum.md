@@ -16,7 +16,7 @@ get
 {
  "success":true,  //false-失败，true-成功
   "msg":"操作成功",//操作结果信息
-  "data":{        //返回业务数据
+  "data":[{        //返回业务数据
          "id":"空间唯一id",
          "creator":"admin",
          "createDate":"2020/12/22 22:11:00",
@@ -26,6 +26,6 @@ get
          "remark":"备注”,
          "enable":1,   //1-启用;0-停用
          "name":"空间名称"
-   }
+   }]
 }
 ```
