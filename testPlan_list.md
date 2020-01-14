@@ -20,7 +20,7 @@ get
 {
   "success":true,  //false-失败，true-成功
   "msg":"操作成功",//操作结果信息
-  "data":{    //返回业务数据
+  "data":[{    //返回业务数据
         "id":"唯一id",
         "creator":"",
         "createDate":"2022/12/22 11:00:00",
@@ -29,6 +29,6 @@ get
         "status":1,
         "name":"名称",
         "remark":"描述"
-  }     
+  }]     
 }
 ```
