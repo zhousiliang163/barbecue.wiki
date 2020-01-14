@@ -1,0 +1,35 @@
+## 步骤配置
+* ### 步骤类型type为1(http)
+```json
+{
+  "method":"get",
+  "url":"请求url",
+  "params":[
+     {
+       "key":"age",
+       "value":"12",
+       "remark":"年龄"
+     }
+  ],
+  "headers":[
+     {
+       "key":"age",
+       "value":"12",
+       "remark":"年龄"
+     }
+  ],
+  "body":{
+     "type":"text",
+     "data":"body内容"
+  },
+  "preScript":"前置脚本",
+  "testScript":"后置脚本",
+  "assertions":[//断言
+      {
+         "name":"名称",
+         "content":"断言内容"
+      }
+  ],
+  "response":"请求响应"
+}
+```
