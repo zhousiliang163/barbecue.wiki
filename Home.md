@@ -21,9 +21,7 @@
 * [启用/禁用测试用例/文件](testCase_onOrOff) 
 
 ## 全局变量管理
-* [新增](variable_global_add) 
-* [删除](variable_global_delete) 
-* [修改](variable_global_edit)
+* [保存](variable_global_save) 
 * [列表](variable_global_list)  
 
 ## 环境管理
@@ -33,15 +31,11 @@
 * [列表](environment_list)  
 
 ## 环境变量管理
-* [新增](variable_environment_add) 
-* [删除](variable_environment_delete) 
-* [修改](variable_environment_edit)
+* [保存](variable_environment_save) 
 * [列表](variable_environment_list)  
 
 ## 测试计划变量管理
-* [新增](variable_testPlan_add) 
-* [删除](variable_testPlan_delete) 
-* [修改](variable_testPlan_edit)
+* [保存](variable_testPlan_save) 
 * [列表](variable_testPlan_list)  
 
 ## 测试用例步骤管理  
