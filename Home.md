@@ -22,7 +22,7 @@
 
 ## 全局变量管理
 * [保存](variable_global_save) 
-* [获取变量](variable_global_list)  
+* [获取所有变量](variable_global_getAllByProjectId)  
 
 ## 环境管理
 * [新增](environment_add) 
@@ -32,11 +32,11 @@
 
 ## 环境变量管理
 * [保存](variable_environment_save) 
-* [获取变量](variable_environment_list)  
+* [获取所有变量](variable_environment_getAllByEnvCode)  
 
 ## 测试计划变量管理
 * [保存](variable_testPlan_save) 
-* [获取变量](variable_testPlan_list)  
+* [获取所有变量](variable_testPlan_getAllByTestPlanId)  
 
 ## 测试用例步骤管理  
 * [根据测试用例Id获取步骤](testCaseStep_getStepListByTestCaseId)  
