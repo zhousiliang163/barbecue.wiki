@@ -16,7 +16,7 @@ get
 ```
 
 ## 响应  
-```json 
+```json
 {
   "success":true,  //false-失败，true-成功
   "msg":"操作成功",//操作结果信息
@@ -27,13 +27,16 @@ get
           "modifier":"修改者",
           "modifyDate":"2020/12/22 22:11:00",
           "status":1,  //1-在用;0-删除
-          "remark":"备注”,
+          "remark":"备注",
           "enable":1,   //1-启用;0-停用
           "pid":"上级步骤id",
           "testCaseId":"测试用例id",
           "isScript":1,//1-是；0-否
-          "stepConfig":"",
+          "stepName":"步骤名称",
+          "type":1,//步骤类型
+          "stepConfig":"详细内容，请单击【步骤配置】",
           "scriptContent":"脚本内容"
   }]
 }
 ```
+[步骤配置](testCaseStep_config)
