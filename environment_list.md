@@ -20,13 +20,13 @@ get
 {
   "success":true,  //false-失败，true-成功
   "msg":"操作成功",//操作结果信息
-  "data":{    //返回业务数据
+  "data":[{    //返回业务数据
       
       "id":"",
       "envCode":"环境code",
       "projectId":"项目id",
       "remark":"描述"
 
-  }     
+  }]     
 }
 ```
