@@ -1,0 +1,39 @@
+[返回首页](home)
+## url  
+/barbecue/testCaseStep/getStepListByTestCaseId  
+
+## method    
+get  
+
+## 描述  
+根据测试用例Id获取步骤 
+
+## 请求参数  
+```json 
+{
+  "testCaseId":"测试用命id"
+}
+```
+
+## 响应  
+```json 
+{
+  "success":true,  //false-失败，true-成功
+  "msg":"操作成功",//操作结果信息
+  "data":[{        //返回业务数据
+          "id":"唯一id",
+          "creator":"admin",
+          "createDate":"2020/12/22 22:11:00",
+          "modifier":"修改者",
+          "modifyDate":"2020/12/22 22:11:00",
+          "status":1,  //1-在用;0-删除
+          "remark":"备注”,
+          "enable":1,   //1-启用;0-停用
+          "pid":"上级步骤id",
+          "testCaseId":"测试用例id",
+          "isScript":1,//1-是；0-否
+          "stepConfig":"",
+          "scriptContent":"脚本内容"
+  }]
+}
+```
