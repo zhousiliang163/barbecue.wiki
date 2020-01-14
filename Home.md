@@ -42,6 +42,5 @@
 * [根据测试用例Id获取步骤](testCaseStep_getStepListByTestCaseId)  
 * [根据步骤Id获取子步骤](testCaseStep_getChildStepListByStepId) 
 * [删除步骤](testCaseStep_deleteByStepId) 
-### http步骤
-* [保存](testCaseStep_http_save) 
-* [发送](testCaseStep_http__send) 
+* [保存步骤](testCaseStep_save) 
+* [http发送](testCaseStep_http__send) 
