@@ -11,10 +11,8 @@ post
 ## 请求参数  
 ```json 
 {
-  "pid":"父文件夹Id",
+  "id":"唯一id",
   "name":"名称",
-  "type":1,//1-文件夹；2-测试用例
-  "testPlanId":"测试计划id",
   "remark":"描述"
 }
 ```
