@@ -13,6 +13,8 @@
 
 ## 测试计划报告
 * [根据测试计划id获取报告](testPlan_report_getByTestPlanId) 
+* [根据报告id获取报告](testPlan_report_getById) 
+
 
 ## 测试用例/文件夹管理
 * [新增测试用例/文件](testCase_add) 
