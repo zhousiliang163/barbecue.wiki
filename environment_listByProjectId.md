@@ -1,12 +1,12 @@
 [返回首页](home)
 ## url  
-/barbecue/environment/list  
+/barbecue/environment/listByProjectId  
 
 ## method    
 get  
 
 ## 描述  
-环境列表
+根据项目id获取环境
 
 ## 请求参数  
 ```json 
