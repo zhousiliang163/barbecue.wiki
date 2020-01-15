@@ -32,7 +32,7 @@
 * [新增](environment_add) 
 * [删除](environment_delete) 
 * [修改](environment_edit)
-* [列表](environment_list)  
+* [根据项目id获取环境](environment_listByProjectId)  
 
 ## 环境变量管理
 * [保存](variable_environment_save) 
