@@ -12,7 +12,7 @@
 * [执行测试计划和查看执行结果](testPlan_run) 
 
 ## 测试计划报告
-* [报告列表](testPlan_report_getByTestPlanId) 
+* [根据测试计划id获取报告](testPlan_report_getByTestPlanId) 
 
 ## 测试用例/文件夹管理
 * [新增测试用例/文件](testCase_add) 
