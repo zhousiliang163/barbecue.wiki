@@ -1,12 +1,12 @@
 [返回首页](home)
 ## url  
-/barbecue/testPlan/list  
+/barbecue/testPlan/getByProjectId  
 
 ## method    
 get  
 
 ## 描述  
-测试计划列表
+根据项目id获取测试计划列表
 
 ## 请求参数  
 ```json 
