@@ -9,7 +9,7 @@
 * [删除测试计划](testPlan_delete) 
 * [修改测试计划](testPlan_edit)
 * [测试计划列表](testPlan_list) 
-* [执行测试计划和查看执行结果]-(testPlan_run) 
+* [执行测试计划和查看执行结果](testPlan_run) 
 
 
 ## 测试用例/文件夹管理
