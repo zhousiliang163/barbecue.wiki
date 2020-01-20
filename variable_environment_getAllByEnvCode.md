@@ -1,17 +1,17 @@
 [返回首页](home)
 ## url  
-/barbecue/variable/global/getAllByEnvId 
+/barbecue/variable/environment/getAllByEnvCode 
 
 ## method    
 get  
 
 ## 描述  
-根据环境id获取所有变量
+根据环境code获取所有变量
 
 ## 请求参数  
 ```json 
 {
-  "envId":"环境Id"
+  "envCode":"环境code"
 }
 
 ```
