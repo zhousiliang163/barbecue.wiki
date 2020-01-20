@@ -1,17 +1,18 @@
 [返回首页](home)
 ## url  
-/barbecue/testCase/getChildByFolderId  
+/barbecue/testCase/getChildByTestPlanIdAndPId  
 
 ## method    
 get  
 
 ## 描述  
-根据文件夹id获取子文件夹和测试用例
+根据测试计划id和父id获取子文件夹和测试用例
 
 ## 请求参数  
 ```json 
 {
-  "id":"文件夹id"
+  "testPlanId":"测试计划id",
+  "pid":"父id"
 }
 ```
 
