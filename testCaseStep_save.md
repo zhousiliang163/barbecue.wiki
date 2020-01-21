@@ -18,6 +18,7 @@ post
           "stepName":"步骤名称",
           "type":1,//步骤类型
           "stepConfig":"详细内容，请单击【步骤配置】",
+          "isScript":true,
           "scriptContent":"脚本内容"
 }
 ```
