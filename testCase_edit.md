@@ -12,7 +12,9 @@ post
 ```json 
 {
   "id":"唯一id",
+  "pid":"父文件夹Id",
   "name":"名称",
+  "runOrder":1,//执行顺序
   "remark":"描述"
 }
 ```
