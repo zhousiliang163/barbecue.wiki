@@ -12,7 +12,8 @@ post
 ```json 
 {
   "name":"名称",
-  "remark":"描述"
+  "remark":"描述",
+  "projectId":"项目id"
 }
 ```
 
