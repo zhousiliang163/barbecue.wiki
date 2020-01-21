@@ -42,8 +42,7 @@
 * [获取所有变量](variable_testPlan_getAllByTestPlanId)  
 
 ## 测试用例步骤管理  
-* [根据测试用例Id获取步骤](testCaseStep_getStepListByTestCaseId)  
-* [根据步骤Id获取子步骤](testCaseStep_getChildStepListByStepId) 
+* [根据步骤Id获取子步骤](testCaseStep_getChildsByTestCaseIdAndPId) 
 * [删除步骤](testCaseStep_deleteByStepId) 
 * [保存步骤](testCaseStep_save) 
 * [http发送](testCaseStep_http__send) 
