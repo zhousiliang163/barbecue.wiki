@@ -1,17 +1,18 @@
 [返回首页](home)
 ## url  
-/barbecue/testCaseStep/getChildStepListByStepId  
+/barbecue/testCaseStep/getChildsByTestCaseIdAndPId  
 
 ## method    
 get  
 
 ## 描述  
-根据步骤Id获取子步骤 
+根据测试用例id和父步骤Id获取子步骤 
 
 ## 请求参数  
 ```json 
 {
-  "stepId":"步骤id"
+  "pid":"父步骤id",
+  "testCaseId":"测试用例id"
 }
 ```
 
