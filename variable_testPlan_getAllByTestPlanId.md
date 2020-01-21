@@ -1,6 +1,6 @@
 [返回首页](home)
 ## url  
-/barbecue/variable/global/getAllByTestPlanId
+/barbecue/variable/testPlan/getAllByTestPlanId
 
 ## method    
 get  
