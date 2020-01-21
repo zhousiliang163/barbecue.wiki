@@ -15,6 +15,7 @@ post
   "name":"名称",
   "type":1,//1-文件夹；2-测试用例
   "testPlanId":"测试计划id",
+  "runOrder":1,//执行顺序
   "remark":"描述"
 }
 ```
