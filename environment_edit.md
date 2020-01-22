@@ -13,7 +13,6 @@ edit环境
 {
   "id":"",
   "envCode":"环境code",
-  "projectId":"项目id",
   "remark":"描述"
 }
 ```
