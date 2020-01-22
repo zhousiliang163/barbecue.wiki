@@ -19,6 +19,7 @@ post
           "type":1,//步骤类型
           "stepConfig":"字符串，详细格式，请单击【步骤配置】",
           "isScript":true,
+          "runOrder":1,
           "scriptContent":"脚本内容"
 }
 ```
