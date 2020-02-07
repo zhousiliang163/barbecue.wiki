@@ -19,10 +19,7 @@
        "remark":"年龄"
      }
   ],
-  "body":{
-     "type":"text",
-     "data":"body内容"
-  },
+  "body":"body内容",
   "preScript":"前置脚本",
   "testScript":"后置脚本",
   "assertions":[//断言
