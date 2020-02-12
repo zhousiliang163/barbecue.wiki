@@ -25,9 +25,39 @@ http步骤发送
 ## 响应  
 ```json 
 {
-  "success":true,  //false-失败，true-成功
-  "msg":"操作成功",//操作结果信息
-  "data":""    //返回业务数据
-       
+    "success": true,
+    "code": 0,
+    "msg": "success",
+    "data": {
+        "body": "{\n    \"testData\": \"12\"\n}",
+        "headers": [
+            {
+                "name": "Content-Type",
+                "value": "application/json;charset=UTF-8"
+            },
+            {
+                "name": "Transfer-Encoding",
+                "value": "chunked"
+            },
+            {
+                "name": "Date",
+                "value": "Wed, 12 Feb 2020 13:55:31 GMT"
+            }
+        ],
+        "statusCode": 200,
+        "time": 373,
+        "testResults": [
+            {
+                "assertionName": "fail",
+                "success": false,
+                "msg": "expected:<1> but was:<2>"
+            },
+            {
+                "assertionName": "success",
+                "success": true,
+                "msg": null
+            }
+        ]
+    }
 }
 ```
