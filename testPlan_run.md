@@ -55,10 +55,8 @@ get
                                         "stepName": "名称",
                                         "type": 1,//1-http；4-断言
                                         "typeName": "http",
-                                        "result": {
-                                            "success": true
-                                        },
-                                        "response": {
+                                        "data": {
+                                            "success": true,
                                             "time": "200ms",
                                             "statusCode": "200"
                                         },
@@ -67,9 +65,9 @@ get
                                                 "stepName": "名称",
                                                 "type": 4,
                                                 "typeName": "断言",
-                                                "result": {
+                                                "data": {
                                                     "success": true,
-                                                    "data": "结果数据"
+                                                    "msg": "结果信息"
                                                 }
                                             }
                                         ]
@@ -78,9 +76,9 @@ get
                                         "stepName": "名称",
                                         "type": 4,
                                         "typeName": "断言",
-                                        "result": {
+                                        "data": {
                                             "success": true,
-                                            "data": "结果数据"
+                                            "msg": "结果信息"
                                         }
                                     }
                                 ]
@@ -102,9 +100,7 @@ get
                                 "type": 1,
                                 "typeName": "http",
                                 "result": {
-                                    "success": true
-                                },
-                                "response": {
+                                    "success": true,
                                     "time": "200ms",
                                     "statusCode": "200"
                                 },
@@ -113,9 +109,9 @@ get
                                         "stepName": "名称",
                                         "type": 4,
                                         "typeName": "断言",
-                                        "result": {
+                                        "data": {
                                             "success": true,
-                                            "data": "结果数据"
+                                            "msg": "结果信息"
                                         }
                                     }
                                 ]
@@ -124,9 +120,9 @@ get
                                 "stepName": "名称",
                                 "type": 4,
                                 "typeName": "断言",
-                                "result": {
+                                "data": {
                                     "success": true,
-                                    "data": "结果数据"
+                                    "msg": "结果数据"
                                 }
                             }
                         ]
@@ -158,9 +154,7 @@ get
                                         "type": 1,
                                         "typeName": "http",
                                         "result": {
-                                            "success": true
-                                        },
-                                        "response": {
+                                            "success": true,
                                             "time": "200ms",
                                             "statusCode": "200"
                                         },
@@ -169,9 +163,9 @@ get
                                                 "stepName": "名称",
                                                 "type": 4,
                                                 "typeName": "断言",
-                                                "result": {
+                                                "data": {
                                                     "success": true,
-                                                    "data": "结果数据"
+                                                    "msg": "结果数据"
                                                 }
                                             }
                                         ]
@@ -180,9 +174,9 @@ get
                                         "stepName": "名称",
                                         "type": 4,
                                         "typeName": "断言",
-                                        "result": {
+                                        "data": {
                                             "success": true,
-                                            "data": "结果数据"
+                                            "msg": "结果数据"
                                         }
                                     }
                                 ]
@@ -204,9 +198,7 @@ get
                                 "type": 1,
                                 "typeName": "http",
                                 "result": {
-                                    "success": true
-                                },
-                                "response": {
+                                    "success": true,
                                     "time": "200ms",
                                     "statusCode": "200"
                                 },
@@ -215,9 +207,9 @@ get
                                         "stepName": "名称",
                                         "type": 4,
                                         "typeName": "断言",
-                                        "result": {
+                                        "data": {
                                             "success": true,
-                                            "data": "结果数据"
+                                            "msg": "结果数据"
                                         }
                                     }
                                 ]
@@ -226,9 +218,9 @@ get
                                 "stepName": "名称",
                                 "type": 4,
                                 "typeName": "断言",
-                                "result": {
+                                "data": {
                                     "success": true,
-                                    "data": "结果数据"
+                                    "msg": "结果数据"
                                 }
                             }
                         ]
