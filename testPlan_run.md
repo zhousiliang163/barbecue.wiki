@@ -36,7 +36,11 @@ get
                     "id": "唯一id",
                     "name": "名称",
                     "type": 1,//1-文件夹；2-测试用例
-                    "data": {},
+                    "data": {
+                        "total": 20,
+                        "runnedNum": 20,
+                        "failNum": 10
+                     },
                     "childList": [
                         {
                             "id": "唯一id",
@@ -134,7 +138,11 @@ get
                     "id": "唯一id",
                     "name": "名称",
                     "type": 1,
-                    "data": {},
+                    "data": {
+                        "total": 20,
+                        "runnedNum": 20,
+                        "failNum": 10
+                     },
                     "childList": [
                         {
                             "id": "唯一id",
