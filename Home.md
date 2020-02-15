@@ -22,6 +22,7 @@
 * [删除测试用例/文件](testCase_delete) 
 * [根据测试计划id和父id获取子文件夹和测试用例](testCase_getChildByTestPlanIdAndPId) 
 * [启用/禁用测试用例/文件](testCase_onOrOff) 
+* [执行测试用例](testCase_run) 
 
 ## 全局变量管理
 * [保存](variable_global_save) 
