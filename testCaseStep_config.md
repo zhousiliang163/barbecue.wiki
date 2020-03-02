@@ -19,6 +19,7 @@
        "remark":"年龄"
      }
   ],
+  "contentType":"body数据类型，如application/json",
   "body":"body内容",
   "preScript":"前置脚本",
   "testScript":"后置脚本",
