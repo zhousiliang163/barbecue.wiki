@@ -22,6 +22,7 @@
 * [删除测试用例/文件](testCase_delete) 
 * [根据测试计划id和父id获取子文件夹和测试用例](testCase_getChildByTestPlanIdAndPId) 
 * [根据测试计划id和父id获取子文件夹或者测试用例中最大的runOrder](testCase_getMaxRunOrderByTestPlanIdAndPId) 
+* [移动测试用例、文件夹的位置](testCase_movePosition) 
 * [启用/禁用测试用例/文件](testCase_onOrOff) 
 * [执行测试用例](testCase_run) 
 
@@ -46,6 +47,7 @@
 ## 测试用例步骤管理  
 * [根据测试用例id和父步骤Id获取子步骤](testCaseStep_getChildsByTestCaseIdAndPId) 
 * [根据测试用例id和父步骤Id获取子步骤中最大的runOrder](testCaseStep_getMaxRunOrderByTestCaseIdAndPId) 
+* [移动测试用例步骤的位置](testCaseStep_movePosition) 
 * [删除步骤](testCaseStep_deleteByStepId) 
 * [保存步骤](testCaseStep_save) 
 * [http发送](testCaseStep_http__send) 
