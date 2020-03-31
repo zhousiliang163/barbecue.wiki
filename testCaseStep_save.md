@@ -16,7 +16,7 @@ post
           "pid":"上级步骤id",
           "testCaseId":"测试用例id",
           "stepName":"步骤名称",
-          "type":1,//步骤类型:1-http;202-if;203-while;201-循环控制器
+          "type":1,//步骤类型 1-http;202-if;203-while;201-循环控制器
           "stepConfig":"字符串，详细格式，请单击【步骤配置】",
           "isScript":true,
           "runOrder":1,
