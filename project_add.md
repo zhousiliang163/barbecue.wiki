@@ -13,7 +13,7 @@ post
 {
      "remark":"备注",
      "name":"名称",
-     "":"工作空间id"
+     "workspaceId":"工作空间id"
 }
 ```
 
