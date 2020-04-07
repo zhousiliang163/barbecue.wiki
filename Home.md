@@ -3,7 +3,7 @@
 * [列表](workspace_list)  
 * [新增工作空间](workspace_add) 
 * [启用/禁用工作空间](workspace_onOrOff) 
-* [修改工作空间](workspace_add) 
+* [修改工作空间](workspace_edit) 
 
 ## 项目管理
 * [根据工作空间获取项目](project_getByAccountNumAndWorkspaceId)   
