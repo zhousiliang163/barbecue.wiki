@@ -11,9 +11,8 @@ post
 ## 请求参数  
 ```json 
 {
-  "name":"名称",
-  "remark":"描述",
-  "projectId":"项目id"
+     "remark":"备注",
+     "name":"空间名称"
 }
 ```
 
