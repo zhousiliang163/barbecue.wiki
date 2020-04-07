@@ -10,7 +10,7 @@
 * [列表](project_list)  
 * [新增](project_add) 
 * [启用/禁用](project_onOrOff) 
-* [修改](project_add) 
+* [修改](project_edit) 
 
 ## 测试计划
 * [新增测试计划](testPlan_add) 
