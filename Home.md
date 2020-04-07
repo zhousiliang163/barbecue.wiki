@@ -1,8 +1,16 @@
 ## 工作空间管理
 * [获取工作空间](workspace_getByAccountNum)  
+* [列表](workspace_list)  
+* [新增工作空间](workspace_add) 
+* [启用/禁用工作空间](workspace_onOrOff) 
+* [修改工作空间](workspace_add) 
 
 ## 项目管理
 * [根据工作空间获取项目](project_getByAccountNumAndWorkspaceId)   
+* [列表](project_list)  
+* [新增](project_add) 
+* [启用/禁用](project_onOrOff) 
+* [修改](project_add) 
 
 ## 测试计划
 * [新增测试计划](testPlan_add) 
